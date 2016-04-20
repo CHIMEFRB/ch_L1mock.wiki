@@ -1,7 +1,7 @@
 Welcome to the ch_L1mock wiki!
 
 
-# Getting Started
+### Getting Started
 
 [[System Access]]
 
