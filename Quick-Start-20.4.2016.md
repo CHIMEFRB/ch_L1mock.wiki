@@ -19,7 +19,7 @@ The default python on moose is the out of date python 2.6 which is installed to 
 
 A couple of packages are best installed right away:
 
-    pip install cython numpy scipy matplotlib h5py
+    pip install cython numpy scipy matplotlib h5py Pillow
 
 
 ### Installing the vdif assembler
