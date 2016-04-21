@@ -2,7 +2,7 @@ This is a guide for setting up and running ch_L1mock on the CHIME server "moose"
 
 ### Github setup.
 
-Here I will assume that you have an [ssh key](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account) set up for your github account and working on moose (`ssh github@github.com` should indicate that you have successfully authenticated).  If you really enjoy entering your password a lot, you can access github via https by changing all repository URLs. For example "git@github.com:CHIMEFRB/ch_L1mock.git" becomes "https://github.com/CHIMEFRB/ch_L1mock.git".
+Here I will assume that you have an [ssh key](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account) set up for your github account and working on moose (`ssh github@github.com` should indicate that you have successfully authenticated).  If you really enjoy entering your password a lot, you can access github via https by changing all repository URLs. For example `git@github.com:CHIMEFRB/ch_L1mock.git` becomes `https://github.com/CHIMEFRB/ch_L1mock.git`.
 
 ### Setting up an isolated python environment
 
