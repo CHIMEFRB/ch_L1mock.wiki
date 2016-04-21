@@ -46,6 +46,9 @@ We will use pip to install any remaining requirements, and then install ch_L1moc
     git clone git@github.com:CHIMEFRB/ch_L1mock.git
     cd ch_L1mock
     pip install -r requirements.txt
+    export C_INCLUDE_PATH=~/python_envs/2.7_L1mock/include/
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/python_envs/2.7_L1mock/lib/
+    export CPLUS_INCLUDE_PATH=~/python_envs/2.7_L1mock/include/
     python setup.py develop
 
 That's it, you are ready to go!
