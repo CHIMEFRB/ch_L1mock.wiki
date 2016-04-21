@@ -1,5 +1,9 @@
 This is a guide for setting up and running ch_L1mock on the CHIME server "moose" as of April 20, 2016. As the software, relationship between software packages (and versions thereof), and computing setup on-site evolve, these instructions may become out of date.
 
+### Github setup.
+
+Here I will assume that you have an [ssh key](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account) set up for your github account and working on moose (`ssh github@github.com` should indicate that you have successfully authenticated).  If you really enjoy entering your password a lot, you can access github via https by changing all repository URLs. For example "git@github.com:CHIMEFRB/ch_L1mock.git" becomes "https://github.com/CHIMEFRB/ch_L1mock.git".
+
 ### Setting up an isolated python environment
 
 The default python on moose is the out of date python 2.6 which is installed to /usr/bin. Python 2.7, is installed as /usr/local/bin/python2.7. We will use virtualenv (also installed to /usr/local/bin) to create a local, isolated python environment based on the installed python 2.7. In this guide a virtual python environment will be set up in ~/python_envs/2.7_L1mock, but you can use any location you like.
