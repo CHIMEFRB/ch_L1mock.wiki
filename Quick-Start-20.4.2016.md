@@ -8,6 +8,8 @@ Here I will assume that you have an [ssh key](https://help.github.com/articles/a
 
 The default python on moose is the out of date python 2.6 which is installed to /usr/bin. Python 2.7, is installed as /usr/local/bin/python2.7. We will use virtualenv (also installed to /usr/local/bin) to create a local, isolated python environment based on the installed python 2.7. In this guide a virtual python environment will be set up in ~/python_envs/2.7_L1mock, but you can use any location you like.
 
+    # Get an up-to-date compiler. You will want to add this to your .bashrc
+    source /opt/rh/devtoolset-3/enable
     # Ensure /usr/local/bin is in your path, you may want to add this line to your .bashrc
     export PATH=/usr/local/bin:$PATH
     # Initialize a new virtual python environment.
