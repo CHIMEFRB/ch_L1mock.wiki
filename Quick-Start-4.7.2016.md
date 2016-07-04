@@ -39,6 +39,21 @@ As per the README, edit Makefile.local such that "BINDIR=$(HOME)/python_envs/2.7
     make
     make install
 
+### Installing Bonsai.
+
+The L1 mock currently depends on the *V3 Development* version of Bonsai.
+
+    cd ~/python_envs/2.7_L1mock/src
+    git clone git@github.com:CHIMEFRB/bonsai.git
+    cd bonsai
+    git checkout -b origin/devel_v3    # Change branches to development v3 version.
+    cp examples/Makefile.local.moose Makefile.local
+
+Edit the Makefile.local as above for ch_vdif_assembler. Then:
+
+    make
+    make install
+
 
 ### Installing ch_L1mock and dependancies.
 
