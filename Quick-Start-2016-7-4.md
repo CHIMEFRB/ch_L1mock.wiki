@@ -84,8 +84,7 @@ The first is Kendrick's show-moose-acquisitions.py what can be used to see what 
 
 Next up is Kendrick's "run-vdif-assembler". It is self documented so just try running it.
 
-Finally is the main ch_L1mock driver program "corr-vdif", also self documented.
-
+Finally there are the ch-L1mock driver programs: "corr-vdif" and "run-L1-mock". See this repository's README for usage instructions.
 
 ### Issues, questions, omissions
 
