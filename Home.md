@@ -5,4 +5,4 @@ Welcome to the ch_L1mock wiki!
 
 [[System Access]]
 
-[[Quick Start 20.4.2016]]
+[[Quick Start 2016-7-4]]
