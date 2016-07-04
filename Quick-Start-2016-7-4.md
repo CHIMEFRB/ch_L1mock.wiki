@@ -1,4 +1,4 @@
-This is a guide for setting up and running ch_L1mock on the CHIME server "moose" as of April 20, 2016. As the software, relationship between software packages (and versions thereof), and computing setup on-site evolve, these instructions may become out of date.
+This is a guide for setting up and running ch_L1mock on the CHIME server "moose" as of July 4, 2016. As the software, relationship between software packages (and versions thereof), and computing setup on-site evolve, these instructions may become out of date.
 
 ### Github setup.
 
